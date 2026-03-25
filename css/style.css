@@ -1,0 +1,330 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: #36240eb1;
+    background-attachment: fixed;
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Open Sans', sans-serif;
+}
+header{
+    
+    position: absolute;
+    width: 100%;
+    text-align: center;
+}
+
+header{
+    display: flex;
+    height: 55px;
+    background-color: rgba(56, 45, 38, 0.692);
+    min-width: 470px;
+    font-size: 20px;
+}
+.logo{
+    display: flex;
+    margin-left: 10%;
+    align-items: center;
+    color: rgb(254, 199, 131);
+    text-decoration: none;
+    font-size: 27px;
+    font: 30px;
+    font-weight: 500;
+    font-style: italic;
+   
+}
+.logo:hover{
+    opacity: 0.8;
+    transition: 800ms;
+}
+header #items{
+    float: left;
+    position: relative;
+    height: 100%;
+    padding: 0 10 0 10;
+}
+header .all-menu{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin-right: 17%;
+    list-style-type: none; 
+}
+header .all-menu a{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    display: flex;
+    font-weight: 500;
+    padding-top: 13%;
+    width: 100px;
+    color:rgb(255, 222, 182);
+    text-decoration: none;
+    justify-content: center;
+
+}
+.inst{
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding: 0 10 0 10;
+
+}
+.inst img{
+    margin-right: 20px;
+}
+.inst img:hover{
+   
+    box-shadow: 0px 10px 10px rgba(255, 0, 221, 0.345);
+    transform: scale(1.1) ;
+    transition: all 500ms ease;
+}
+header #items:hover{
+    border-bottom: 2px solid #d5cea3;
+    display:block;
+    background-color: rgba(105, 99, 92, 0.071);
+    
+}
+header #items a:hover{
+    color:rgba(255, 222, 182, 0.735);
+    font-size: 18.3px;
+}
+
+header #items a:active{
+    color: rgba(251, 202, 137, 0.637);
+}
+.dark { /*затемнение фона*/
+    position: relative;
+}
+.filter{/*затемнение*/
+    width: 1519px;
+    height: 698.5px;
+    margin-top: 55px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: hsl(0, 0%, 0%);
+    opacity: 0.6;
+}
+#slider{
+    text-align: center;
+    margin: 0;
+}
+#slides article{
+    width: 20%;
+    float: left;
+}
+#slides .image{
+    width: 500%;
+    line-height: 0;
+}
+#overflow{
+    width: 100%;
+    overflow: hidden;
+}
+.top-slider article img{
+    width: 100%;
+    height: 100%;
+}
+#desktop:checked ~ #slider{
+    max-width: 1536px;
+    height: 750px;
+}
+#swich1:checked ~ #controls label:nth-child(2),
+#swich2:checked ~ #controls label:nth-child(3),
+#swich3:checked ~ #controls label:nth-child(4),
+#swich4:checked ~ #controls label:nth-child(1){
+    background: url('../img/next.png') no-repeat;
+    position: relative;
+    filter: brightness(80%);/*фильтр затемнения*/
+    opacity: 0.4;
+    float: right;
+    margin: 5% 10% 0 0;
+    display: block;
+    height: 75px;
+    width: 75px;
+}
+#swich4:checked ~ #controls label:nth-child(3),
+#swich3:checked ~ #controls label:nth-child(2),
+#swich2:checked ~ #controls label:nth-child(1){
+    background: url('../img/prev.png') no-repeat;
+    position: relative;
+    filter: brightness(80%);
+    opacity: 0.4;
+    float: left;
+    margin: 5% 0 0 10%;
+    display: block;
+    height: 75px;
+    width: 75px;
+}
+label{
+    cursor: pointer;
+}
+.top-slider input{
+    display: none;
+}
+#swich1:checked ~ #slides .image{
+    margin-left: 0;
+}
+#swich2:checked ~ #slides .image{
+    margin-left: -100%;
+}
+#swich3:checked ~ #slides .image{
+    margin-left: -200%;
+}
+#swich4:checked ~ #slides .image{
+    margin-left: -300%;
+}
+#controls{
+    margin: -25% 0 0 0;
+    width: 100%;
+    height: 68px;
+}
+#active label{
+    position: relative;
+    border-radius: 10px;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    opacity: 0.5;
+    background: rgb(72, 72, 72);
+}
+#active{
+    margin: 18% 0 0 0;
+    text-align: center;
+}
+#active label:hover{
+    background: rgb(113, 189, 255);
+    border-color:rgb(72, 72, 72);
+}
+#swich1:checked ~ #active label:nth-child(1),
+#swich2:checked ~ #active label:nth-child(2),
+#swich3:checked ~ #active label:nth-child(3),
+#swich4:checked ~ #active label:nth-child(4){
+    background: #089bda84;
+	border-color: #089bda84 !important;
+}
+#slides .image{ /*анимация пролистывания изображений*/
+	transition: all 800ms cubic-bezier(0.770, 0.00, 0.175, 1.000);
+}
+#controls label:hover{
+    opacity: 0.6;
+}
+#controls label{
+    transition: opacity 0.2s ease-out;
+}
+.nadpis{
+    width: 100%;
+    top: -400px;
+    position: relative;
+    text-align: center;
+    font-size: 32px;
+
+    color: white;
+}
+.nadpis h1{
+    text-shadow: 3px 2px rgba(118, 118, 118, 0.703);
+}
+h2.title{
+    top: -50px;
+    width: 100%;
+    font-size: 44px;
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 45px;
+    position: relative;
+}
+h2.title:after{
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background-color: rgb(28, 28, 28);
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%);
+}
+.emoji{
+    position: absolute;
+    opacity: 0.4;
+    display: flex;
+    left: 35%;
+    font-size: 3em;
+    top: 150px;
+
+}
+.emoji1{
+    position: absolute;
+    opacity: 0.3;
+    display: flex;
+    left: 90%;
+    font-size: 3em;
+    top: 650px;
+
+}
+
+.contact{
+    width: 100%;
+    height: 550px;
+    background: linear-gradient(to top, #75471e9c, #84583130);
+    
+}
+.contact h2{
+    padding-top: 30px;
+    margin-left: 25%;
+    font-size: 2.3em;
+}
+.contact-item{
+    
+    margin-top: 90px;
+    margin-left: 10%;
+}
+.contact-items{
+    padding: 20px;
+    font-size: 1.5em;
+    text-decoration: none;
+    list-style-type: none;
+}
+.contact-items img{
+    margin: 2px 15px 0 0;
+    
+    
+}
+.karta{
+    margin-right: 10%;
+    height: 405px;
+    float: right;
+    margin-bottom: 50px;
+    border: 2px solid rgb(65, 42, 11);
+    display: flexbox;
+    box-shadow: 2px 10px 10px rgba(50, 50, 50, 0.592);
+    width: 500px;
+    filter: brightness(80%);
+    
+}
+.footer{
+    position: relative;
+    margin-top: 0;
+	clear: both;
+	text-align: center;
+	width: 100%;
+	padding:5px 0;
+	background-color: #392a1d84;
+	color: white;
+	height: 180px;
+}
+.copy {
+	font-size: 3rem;
+
+}
+.final{
+    color: rgba(208, 155, 109, 0.981); 
+    text-align: center; 
+    position: absolute;
+     padding: 100px 0 0 0;
+      margin-left: 65% ; 
+      margin-right: 3%;
+}
